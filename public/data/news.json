@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-11-30T15:35:27.088Z",
+  "updatedAt": "2026-12-01T15:41:25.307Z",
   "items": [
+    {
+      "id": "dof-5806111",
+      "source": "DOF",
+      "sourceName": "Diario Oficial de la Federación",
+      "date": "2026-12-01",
+      "edition": "Matutina",
+      "agency": "Secretaría de Hacienda y Crédito Público",
+      "category": "aduanas",
+      "title": "Acuerdo por el que se adscribe funcionalmente una Unidad Administrativa de la Agencia Nacional de Aduanas de México.",
+      "url": "https://sidof.segob.gob.mx/notas/5806111"
+    },
     {
       "id": "dof-5805846",
       "source": "DOF",
