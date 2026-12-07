@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-01T15:41:25.307Z",
+  "updatedAt": "2026-12-07T15:36:14.756Z",
   "items": [
+    {
+      "id": "dof-5806775",
+      "source": "DOF",
+      "sourceName": "Diario Oficial de la Federación",
+      "date": "2026-12-07",
+      "edition": "Matutina",
+      "agency": "Secretaría de Hacienda y Crédito Público",
+      "category": "comercio",
+      "title": "Cuarta Resolución de Modificaciones a las Reglas Generales de Comercio Exterior para 2026 y Anexo 2.",
+      "url": "https://sidof.segob.gob.mx/notas/5806775"
+    },
     {
       "id": "dof-5806111",
       "source": "DOF",
