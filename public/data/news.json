@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-07T15:36:14.756Z",
+  "updatedAt": "2026-12-08T15:36:05.363Z",
   "items": [
+    {
+      "id": "dof-5806908",
+      "source": "DOF",
+      "sourceName": "Diario Oficial de la Federación",
+      "date": "2026-12-08",
+      "edition": "Matutina",
+      "agency": "Secretaría de Economía",
+      "category": "normas",
+      "title": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-086-SE-2026, Industria hulera-Llantas nuevas de construcción radial que son empleadas para cualquier vehículo automotor con un peso bruto vehicular igual o menor a 4 536 kg (10 000 lb) o llantas de construcción radial que excedan un peso bruto vehicular de 4 536 kg (10 000 lb) y cuyo símbolo de velocidad sea T, H, V, W, Y, Z-Especificaciones de Seguridad y métodos de prueba (cancela a la NOM-086- SCFI-2018).",
+      "url": "https://sidof.segob.gob.mx/notas/5806908"
+    },
+    {
+      "id": "dof-5806909",
+      "source": "DOF",
+      "sourceName": "Diario Oficial de la Federación",
+      "date": "2026-12-08",
+      "edition": "Matutina",
+      "agency": "Secretaría de Economía",
+      "category": "normas",
+      "title": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-116-SE-2026, Industria automotriz-Aceites lubricantes para motores a gasolina y diésel- Especificaciones, métodos de prueba e información comercial (cancela a la NOM-116-SCFI- 2018).",
+      "url": "https://sidof.segob.gob.mx/notas/5806909"
+    },
+    {
+      "id": "dof-5806910",
+      "source": "DOF",
+      "sourceName": "Diario Oficial de la Federación",
+      "date": "2026-12-08",
+      "edition": "Matutina",
+      "agency": "Secretaría de Economía",
+      "category": "normas",
+      "title": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-263-SE-2026, Calentadores de agua de uso doméstico o comercial que utilizan como combustible Gas L.P. o Gas Natural-Requisitos de seguridad, especificaciones, métodos de prueba, marcado e información comercial (cancelará a la NOM-200-SCFI-2017).",
+      "url": "https://sidof.segob.gob.mx/notas/5806910"
+    },
     {
       "id": "dof-5806775",
       "source": "DOF",
