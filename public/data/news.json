@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-09T15:38:52.088Z",
+  "updatedAt": "2026-12-15T15:38:52.990Z",
   "items": [
+    {
+      "id": "dof-5807611",
+      "source": "DOF",
+      "sourceName": "Diario Oficial de la Federación",
+      "date": "2026-12-15",
+      "edition": "Matutina",
+      "agency": "Secretaría de Energía",
+      "category": "comercio",
+      "title": "Acuerdo por el que se fusionan diversos trámites en materia de permisos previos de importación y exportación de hidrocarburos, petrolíferos y petroquímicos y se da a conocer el formato de solicitud de permiso previo de importación o exportación de hidrocarburos, petrolíferos y petroquímicos.",
+      "url": "https://sidof.segob.gob.mx/notas/5807611"
+    },
     {
       "id": "dof-5807127",
       "source": "DOF",
