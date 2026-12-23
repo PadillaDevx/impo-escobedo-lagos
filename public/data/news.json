@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-15T15:38:52.990Z",
+  "updatedAt": "2026-12-23T02:02:13.461Z",
   "items": [
+    {
+      "id": "dof-5808537",
+      "source": "DOF",
+      "sourceName": "Diario Oficial de la Federación",
+      "date": "2026-12-22",
+      "edition": "Vespertina",
+      "agency": "Secretaría de Agricultura y Desarrollo Rural",
+      "category": "comercio",
+      "title": "Acuerdo por el que se modifica el artículo segundo transitorio del similar por el cual se establecen los requisitos y medidas fitosanitarias para la movilización nacional de fruta fresca de aguacate con fines de exportación, publicado el 01 de octubre de 2026.",
+      "url": "https://sidof.segob.gob.mx/notas/5808537"
+    },
     {
       "id": "dof-5807611",
       "source": "DOF",
