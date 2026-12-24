@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-23T02:02:13.461Z",
+  "updatedAt": "2026-12-24T15:35:37.578Z",
   "items": [
+    {
+      "id": "dof-5808904",
+      "source": "DOF",
+      "sourceName": "Diario Oficial de la Federación",
+      "date": "2026-12-24",
+      "edition": "Matutina",
+      "agency": "Secretaría de Hacienda y Crédito Público",
+      "category": "comercio",
+      "title": "Convenio por el que se prorroga la vigencia del diverso que celebran la Secretaría de Hacienda y Crédito Público y el Estado de Sonora, para la internación e importación temporal de vehículos al Estado de Sonora, publicado en el Diario Oficial de la Federación el 25 de noviembre de 2005.",
+      "url": "https://sidof.segob.gob.mx/notas/5808904"
+    },
     {
       "id": "dof-5808537",
       "source": "DOF",
